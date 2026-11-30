@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+       <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+       <title>school management system</title>
+    <link rel="stylesheet" href="style.css">
+    <head>
+        <body>
+            <header>
+                <h1>school management system</h1>
+                <p>students, Attendance & Academic</p>
+            </header>
+            <main class="container">
+                <!--dashboard-->
+            <section class="stats">
+                <div class="card">
+                    <h3>total students</h3>
+                    <p id="totalstudents">0</p>
+                </div>
+                <div class="card">
+                    <h3>present Today</h3>
+                    <p id="present students">0</p>
+                </div> 
+                <div class="card">
+                    <h3>average grade</h3>
+                    <p id="average grade">0</p>
+                </div>
+            </section>
+            <!--Add student-->
+            <section class="panel">
+                <h2>Register student</h2>
+                <form id="studentForm">
+                <input type="text" id="studentName"
+                placeholder="student Full name"required>
+                <input type="text" id="studentclass"
+                placeholder="class (e.g BBIT 1)"required>
+                <input type="text"id="student Adm"
+                placeholder="Admission Number"required>
+                <button type="submit">Add student</button>
+                </form>
+            </section>
+            <!--student records-->
+            <section class="panel">
+                <h2>student records</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Adm No.</th>
+                                <th>Name</th>
+                                <th>class</th>
+                                <th>Attendance</th>
+                                <th>Grade (%)</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="student table"></tbody>
+                    </table>
+                </div>
+            </section>
+            </main>
+            <script src="script.js"></script>
+        </body>
+</html>
